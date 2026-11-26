@@ -29,7 +29,6 @@ app/storage/documents/
 
 # --- Local AI Runtime / Model Artifacts ---
 engine/
-models/
 *.gguf
 
 # --- Logs / Debug Outputs ---
